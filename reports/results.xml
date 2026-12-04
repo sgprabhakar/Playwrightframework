@@ -1,0 +1,8 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="1" errors="0" time="80143.904843">
+<testsuite name="E2ETestcase1.spec.ts" timestamp="2026-12-03T16:05:21.239Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="E2E_Employee_Create" classname="E2ETestcase1.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>
