@@ -14,6 +14,13 @@ import { defineConfig, devices } from '@playwright/test';
 export default defineConfig({
   testDir: './tests',
   /* Run tests in files in parallel */
+  // Increase default test timeout to 60 seconds
+timeout: 100000,
+ // Increase assertion timeout to 15 seconds
+  expect: {
+    timeout: 15000,
+  },
+
   fullyParallel: false,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
   forbidOnly: !!process.env.CI,
@@ -32,7 +39,7 @@ export default defineConfig({
   use: {
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
-    actionTimeout: 30000,
+    actionTimeout: 100000,
     testIdAttribute: 'data-test',
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',

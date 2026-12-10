@@ -1,8 +1,33 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="1" errors="0" time="80143.904843">
-<testsuite name="E2ETestcase1.spec.ts" timestamp="2026-12-03T16:05:21.239Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="E2E_Employee_Create" classname="E2ETestcase1.spec.ts">
-<skipped>
-</skipped>
+<testsuites id="" name="" tests="4" failures="0" skipped="0" errors="0" time="164.493035">
+<testsuite name="E2ETestcase1.spec.ts" timestamp="2026-12-09T13:37:53.512Z" hostname="chromium" tests="4" failures="0" skipped="0" time="95.641" errors="0">
+<testcase name="E2E_Employee_Create" classname="E2ETestcase1.spec.ts" time="27.944">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\E2ETestcase1-E2E-Employee-Create-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E2E_Employee_Create_Edit_Delete" classname="E2ETestcase1.spec.ts" time="30.89">
+<system-out>
+<![CDATA[Janet1796823531041
+
+[[ATTACHMENT|..\test-results\E2ETestcase1-E2E-Employee-Create-Edit-Delete-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Leave_TC_1" classname="E2ETestcase1.spec.ts" time="20.337">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\E2ETestcase1-Leave-TC-1-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Admin_TC_1" classname="E2ETestcase1.spec.ts" time="16.47">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\E2ETestcase1-Admin-TC-1-chromium\trace.zip]]
+]]>
+</system-out>
 </testcase>
 </testsuite>
 </testsuites>

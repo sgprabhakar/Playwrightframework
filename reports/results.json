@@ -5,7 +5,7 @@
       "C:\\Users\\Prabhakar\\OneDrive\\Desktop\\Playwright\\PlaywrightFramework1\\node_modules\\@playwright\\test\\cli.js",
       "test",
       "tests/E2ETestcase1.spec.ts",
-      "--debug"
+      "--headed"
     ],
     "configFile": "C:\\Users\\Prabhakar\\OneDrive\\Desktop\\Playwright\\PlaywrightFramework1\\playwright.config.ts",
     "rootDir": "C:/Users/Prabhakar/OneDrive/Desktop/Playwright/PlaywrightFramework1/tests",
@@ -17,7 +17,7 @@
     "globalTimeout": 0,
     "grep": {},
     "grepInvert": null,
-    "maxFailures": 1,
+    "maxFailures": 0,
     "metadata": {
       "actualWorkers": 1
     },
@@ -37,7 +37,7 @@
         "testMatch": [
           "**/*.@(spec|test).?(c|m)[jt]s?(x)"
         ],
-        "timeout": 0
+        "timeout": 100000
       }
     ],
     "filteredProjects": [
@@ -55,11 +55,11 @@
         "snapshotDir": "C:\\Users\\Prabhakar\\OneDrive\\Desktop\\Playwright\\PlaywrightFramework1\\tests",
         "testIgnore": [],
         "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
-        "timeout": 0,
+        "timeout": 100000,
         "use": {
           "screenshot": "only-on-failure",
           "video": "retain-on-failure",
-          "actionTimeout": 30000,
+          "actionTimeout": 100000,
           "testIdAttribute": "data-test",
           "trace": "on",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
@@ -116,7 +116,7 @@
     "updateSnapshots": "default",
     "updateSourceMethod": "patch",
     "version": "1.65.2",
-    "workers": 1,
+    "workers": 4,
     "webServer": null
   },
   "suites": [
@@ -132,7 +132,7 @@
           "tags": [],
           "tests": [
             {
-              "timeout": 0,
+              "timeout": 100000,
               "annotations": [],
               "expectedStatus": "passed",
               "projectId": "chromium",
@@ -141,29 +141,153 @@
                 {
                   "workerIndex": 0,
                   "parallelIndex": 0,
-                  "status": "skipped",
-                  "duration": 0,
+                  "status": "passed",
+                  "duration": 27944,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T16:05:22.095Z",
+                  "startTime": "2026-12-09T13:37:54.092Z",
                   "annotations": [],
                   "attachments": [
                     {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\Prabhakar\\OneDrive\\Desktop\\Playwright\\PlaywrightFramework1\\test-results\\E2ETestcase1-E2E-Employee-Create-chromium\\test-failed-1.png"
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Prabhakar\\OneDrive\\Desktop\\Playwright\\PlaywrightFramework1\\test-results\\E2ETestcase1-E2E-Employee-Create-chromium\\trace.zip"
                     }
                   ]
                 }
               ],
-              "status": "skipped"
+              "status": "expected"
             }
           ],
           "id": "3951d97b1ae174afff89-7669c4cc4b1026adda0a",
           "file": "E2ETestcase1.spec.ts",
-          "line": 12,
+          "line": 17,
+          "column": 1
+        },
+        {
+          "title": "E2E_Employee_Create_Edit_Delete",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 30890,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "Janet1796823531041\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T13:38:35.080Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Prabhakar\\OneDrive\\Desktop\\Playwright\\PlaywrightFramework1\\test-results\\E2ETestcase1-E2E-Employee-Create-Edit-Delete-chromium\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3951d97b1ae174afff89-2f836bb19304be63bc71",
+          "file": "E2ETestcase1.spec.ts",
+          "line": 49,
+          "column": 1
+        },
+        {
+          "title": "Leave_TC_1",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 100000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 20337,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T13:39:07.428Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Prabhakar\\OneDrive\\Desktop\\Playwright\\PlaywrightFramework1\\test-results\\E2ETestcase1-Leave-TC-1-chromium\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3951d97b1ae174afff89-fc808974e3f3720e8ba7",
+          "file": "E2ETestcase1.spec.ts",
+          "line": 93,
+          "column": 1
+        },
+        {
+          "title": "Admin_TC_1",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 100000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 16470,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T13:39:28.426Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Prabhakar\\OneDrive\\Desktop\\Playwright\\PlaywrightFramework1\\test-results\\E2ETestcase1-Admin-TC-1-chromium\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3951d97b1ae174afff89-6486a9bd65bb6b7ad7fc",
+          "file": "E2ETestcase1.spec.ts",
+          "line": 133,
           "column": 1
         }
       ]
@@ -171,10 +295,10 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-03T16:05:21.000Z",
-    "duration": 80143904.843,
-    "expected": 0,
-    "skipped": 1,
+    "startTime": "2026-12-09T13:37:52.419Z",
+    "duration": 164493.035,
+    "expected": 4,
+    "skipped": 0,
     "unexpected": 0,
     "flaky": 0
   }

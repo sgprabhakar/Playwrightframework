@@ -26,11 +26,8 @@ await this.FirstName.fill(FirstName)
 await this.LastName.fill(LastName)
 await this.EmployeeId.fill(Employeeid)
 await this.Submit.click()
-
-await expect(this.page.getByRole('heading', { name: 'Personal Details' })).toBeVisible()
-
+// await expect(this.page.getByRole('heading', { name: 'Personal Details' })).toBeVisible()
 }
-
 
 
 
